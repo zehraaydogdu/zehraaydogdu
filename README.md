@@ -99,11 +99,11 @@
 ### GitHub istatistiklerim
 
 <p>
-  <a href="https://github.com/zehraaydogdu?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=zehraaydogdu&layout=compact&langs_count=6&locale=tr&hide_border=true&theme=github_dark"><img height="150" alt="En çok kullandığım diller" src="https://github-readme-stats.vercel.app/api/top-langs?username=zehraaydogdu&layout=compact&langs_count=6&locale=tr&hide_border=true"></picture></a>
-  <a href="https://github.com/zehraaydogdu?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=zehraaydogdu&show_icons=true&hide_rank=true&locale=tr&hide_border=true&theme=github_dark"><img height="150" alt="GitHub istatistiklerim" src="https://github-readme-stats.vercel.app/api?username=zehraaydogdu&show_icons=true&hide_rank=true&locale=tr&hide_border=true"></picture></a>
+  <a href="https://github.com/zehraaydogdu?tab=repositories"><img height="150" alt="En çok kullandığım diller" src="https://github-readme-stats.vercel.app/api/top-langs?username=zehraaydogdu&layout=compact&langs_count=6&locale=tr"></a>
+  <a href="https://github.com/zehraaydogdu?tab=repositories"><img height="150" alt="GitHub istatistiklerim" src="https://github-readme-stats.vercel.app/api?username=zehraaydogdu&show_icons=true&hide_rank=true&locale=tr"></a>
 </p>
 <p>
-  <a href="https://github.com/zehraaydogdu?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=zehraaydogdu&locale=tr&hide_border=true&theme=github-dark-blue"><img height="170" alt="Toplam katkı ve katkı serisi" src="https://streak-stats.demolab.com/?user=zehraaydogdu&locale=tr&hide_border=true"></picture></a>
+  <a href="https://github.com/zehraaydogdu?tab=repositories"><img height="170" alt="Toplam katkı ve katkı serisi" src="https://streak-stats.demolab.com/?user=zehraaydogdu&locale=tr"></a>
 </p>
 
 <picture>

@@ -99,11 +99,11 @@
 ### GitHub stats
 
 <p>
-  <a href="https://github.com/zehraaydogdu?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=zehraaydogdu&layout=compact&langs_count=6&hide_border=true&theme=github_dark"><img height="150" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs?username=zehraaydogdu&layout=compact&langs_count=6&hide_border=true"></picture></a>
-  <a href="https://github.com/zehraaydogdu?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=zehraaydogdu&show_icons=true&hide_rank=true&hide_border=true&theme=github_dark"><img height="150" alt="My GitHub stats" src="https://github-readme-stats.vercel.app/api?username=zehraaydogdu&show_icons=true&hide_rank=true&hide_border=true"></picture></a>
+  <a href="https://github.com/zehraaydogdu?tab=repositories"><img height="150" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs?username=zehraaydogdu&layout=compact&langs_count=6"></a>
+  <a href="https://github.com/zehraaydogdu?tab=repositories"><img height="150" alt="My GitHub stats" src="https://github-readme-stats.vercel.app/api?username=zehraaydogdu&show_icons=true&hide_rank=true"></a>
 </p>
 <p>
-  <a href="https://github.com/zehraaydogdu?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=zehraaydogdu&hide_border=true&theme=github-dark-blue"><img height="170" alt="Total contributions and streak" src="https://streak-stats.demolab.com/?user=zehraaydogdu&hide_border=true"></picture></a>
+  <a href="https://github.com/zehraaydogdu?tab=repositories"><img height="170" alt="Total contributions and streak" src="https://streak-stats.demolab.com/?user=zehraaydogdu"></a>
 </p>
 
 <picture>
